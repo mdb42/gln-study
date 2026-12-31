@@ -1,0 +1,118 @@
+{
+  "source": "https://www2.math.uu.se/~astrombe/emaass/psl2z/coeff9",
+  "sha256": "34036b8ae0a41bc5e1416adcb3841cd4be8bc0058d32c8e8a60d9bba24cff5a0",
+  "r": 9.533695261353557,
+  "entries": 455,
+  "primes": 87,
+  "composites": 367,
+  "prime_digits": 70,
+  "max_composite_error": "2.9239E-69",
+  "hecke_products_each": 983,
+  "published_c2": -1.0683335512235708,
+  "estimated_c2": -1.068333551223571,
+  "inversion_slope": 0.643468707274426,
+  "unshifted_estimate": -1.0683335512242358,
+  "test_points": [
+    [
+      0.11,
+      0.45
+    ],
+    [
+      0.11,
+      0.65
+    ],
+    [
+      0.11,
+      0.85
+    ],
+    [
+      0.11,
+      1.15
+    ],
+    [
+      0.23,
+      0.45
+    ],
+    [
+      0.23,
+      0.65
+    ],
+    [
+      0.23,
+      0.85
+    ],
+    [
+      0.23,
+      1.15
+    ],
+    [
+      0.37,
+      0.45
+    ],
+    [
+      0.37,
+      0.65
+    ],
+    [
+      0.37,
+      0.85
+    ],
+    [
+      0.37,
+      1.15
+    ],
+    [
+      0.43,
+      0.45
+    ],
+    [
+      0.43,
+      0.65
+    ],
+    [
+      0.43,
+      0.85
+    ],
+    [
+      0.43,
+      1.15
+    ]
+  ],
+  "convergence": [
+    {
+      "harmonics": 4,
+      "estimate": -1.0680083013070585,
+      "published_max_gap": 0.005785674820238396,
+      "recovered_max_gap": 0.00569528973771416,
+      "flipped_max_gap": 1.7194684091947585
+    },
+    {
+      "harmonics": 8,
+      "estimate": -1.0683335528045899,
+      "published_max_gap": 5.701977372485345e-07,
+      "recovered_max_gap": 5.697597590392789e-07,
+      "flipped_max_gap": 1.719478858610287
+    },
+    {
+      "harmonics": 16,
+      "estimate": -1.068333551223571,
+      "published_max_gap": 7.771561172376096e-16,
+      "recovered_max_gap": 8.881784197001252e-16,
+      "flipped_max_gap": 1.7194788586110734
+    },
+    {
+      "harmonics": 32,
+      "estimate": -1.068333551223571,
+      "published_max_gap": 7.771561172376096e-16,
+      "recovered_max_gap": 8.881784197001252e-16,
+      "flipped_max_gap": 1.7194788586110734
+    },
+    {
+      "harmonics": 64,
+      "estimate": -1.068333551223571,
+      "published_max_gap": 7.771561172376096e-16,
+      "recovered_max_gap": 8.881784197001252e-16,
+      "flipped_max_gap": 1.7194788586110734
+    }
+  ]
+}
